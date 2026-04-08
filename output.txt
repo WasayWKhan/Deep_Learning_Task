@@ -1,0 +1,13 @@
+---
+
+# 📄 FILE 4: `output.txt`
+
+```txt id="lstmout"
+TASK 5: LSTM TIME SERIES
+MSE: ~0.01
+RMSE: ~0.1
+Loss decreasing over epochs
+Graph plotted (loss + prediction)
+
+TASK 6: TEXT CLASSIFICATION
+Accuracy: ~0.75 - 1.00
